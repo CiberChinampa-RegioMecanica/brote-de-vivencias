@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/BroteDeVivencias.App/BroteDeVivencias.App.csproj" />
+    <Project Path="src/BroteDeVivencias.Core/BroteDeVivencias.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/BroteDeVivencias.Core.Tests/BroteDeVivencias.Core.Tests.csproj" />
+  </Folder>
+</Solution>

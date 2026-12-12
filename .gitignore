@@ -1,0 +1,41 @@
+bin/
+obj/
+.vs/
+.idea/
+*.user
+TestResults/
+.superpowers/
+
+# Copias temporales de trabajo (worktrees de agentes)
+.claude/
+
+# Nunca subir llaves, contraseñas, APK ni bases (la firma vive en ~/.local/share/brote-de-vivencias-firma)
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+clave.txt
+.env
+*.apk
+*.aab
+*.db3
+*.jardin
+# secretos (auditoría 2026-12-01)
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+# bases apartadas o importadas, y la configuración de fdroid (auditoría 2026-12-11)
+*.db3-wal
+*.db3-shm
+*.db3-journal
+*.db3.ilegible-*
+*.db3.antes-de-importar-*
+*.importada
+config.yml

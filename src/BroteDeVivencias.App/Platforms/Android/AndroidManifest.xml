@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+	<!-- Todo se queda en el teléfono: sin respaldos en la nube ni transferencia a otro equipo. -->
+	<application android:allowBackup="false" android:fullBackupContent="false" android:dataExtractionRules="@xml/reglas_extraccion" android:icon="@mipmap/appicon" android:roundIcon="@mipmap/appicon_round" android:supportsRtl="true" android:label="Brote de Vivencias"></application>
+	<!-- Sin permiso de internet: la app no puede enviar nada.  -->
+	<uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+	<uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+	<uses-permission android:name="android.permission.USE_BIOMETRIC" />
+</manifest>

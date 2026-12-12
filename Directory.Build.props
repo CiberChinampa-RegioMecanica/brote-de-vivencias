@@ -1,0 +1,13 @@
+<Project>
+  <!-- Compilación de publicación: el binario no debe delatar a quien lo compiló.
+       Sin símbolos de depuración (.pdb) y con las rutas de esta carpeta reemplazadas por /fuente
+       (si no, quedan rutas como /home/<usuario>/... dentro de los ensamblados). -->
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <Deterministic>true</Deterministic>
+    <ContinuousIntegrationBuild>true</ContinuousIntegrationBuild>
+    <EmbedUntrackedSources>false</EmbedUntrackedSources>
+    <PathMap>$(MSBuildThisFileDirectory)=/fuente/</PathMap>
+  </PropertyGroup>
+</Project>
