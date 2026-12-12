@@ -109,7 +109,7 @@ Versión larga: [`PRIVACIDAD.md`](PRIVACIDAD.md) (también está dentro de la ap
 
 **Requisitos:** Android 10 o superior, procesador ARM de 64 bits.
 
-Aún **no hay una versión publicada**. Cuando la haya, la huella SHA-256 del certificado de firma será:
+Descarga `BroteDeVivencias-1.4.apk` desde [Releases](../../releases/latest) y comprueba su SHA-256 con el archivo `.sha256` de esa misma página. Para instalarla tienes que permitir «instalar apps desconocidas» a tu navegador o gestor de archivos. La huella SHA-256 del certificado de firma es:
 
 ```
 69:AF:BD:A4:19:02:F9:0C:47:2E:AF:B5:02:BE:98:BC:71:1F:6F:20:0A:5E:AB:F8:BB:64:BE:55:80:79:94:8F

@@ -5,7 +5,7 @@ Brote de Vivencias guarda **datos de salud** de personas que están dejando un h
 ## Cómo avisar
 
 1. En este repositorio: **Security › Report a vulnerability** (aviso privado, solo lo vemos los mantenedores).
-2. Si eso no está disponible, abre un *issue* que diga solo «Tengo un reporte de seguridad» y **sin detalles técnicos**; te contestaremos por ahí para pasar a un canal privado.
+2. Si no puedes usarlo, abre un *issue* que diga solo «Tengo un reporte de seguridad» y **sin detalles técnicos**; te contestaremos por ahí para pasar a un canal privado.
 
 Incluye: versión de la app y de Android, pasos para reproducirlo, qué lograste (leer, saltar el candado, modificar) y, si puedes, una prueba mínima. **No pongas datos reales de nadie.**
 

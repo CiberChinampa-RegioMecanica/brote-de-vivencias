@@ -107,7 +107,7 @@ What you write here (mood, cravings, symptoms, weight, habits) is **health infor
 
 **Requirements:** Android 10 or later, 64-bit ARM.
 
-There is **no published release yet**. When there is, the signing certificate's SHA-256 fingerprint will be:
+Download `BroteDeVivencias-1.4.apk` from [Releases](../../releases/latest) and check its SHA-256 against the `.sha256` file on that page. To install it you must allow "install unknown apps" for your browser or file manager. The signing certificate's SHA-256 fingerprint is:
 
 ```
 69:AF:BD:A4:19:02:F9:0C:47:2E:AF:B5:02:BE:98:BC:71:1F:6F:20:0A:5E:AB:F8:BB:64:BE:55:80:79:94:8F
